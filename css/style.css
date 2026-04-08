@@ -1,0 +1,368 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f2f2f2;
+}
+
+/* TOP */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  align-items: center;
+}
+
+.logo {
+  color: #d60000;
+}
+
+.avatar {
+  width: 40px;
+  border-radius: 50%;
+}
+
+/* MAIN */
+.container {
+  padding: 20px;
+  text-align: center;
+}
+
+.title {
+  font-size: 38px;
+  margin: 10px 0;
+}
+
+.subtitle {
+  color: #666;
+}
+
+/* EMERGENCY BUTTON */
+.emergency-btn {
+  background: linear-gradient(145deg, #ff2e2e, #c40000);
+  color: white;
+  padding: 60px 20px;
+  border-radius: 25px;
+  margin: 30px 0;
+  box-shadow: 0 10px 30px rgba(255,0,0,0.3);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.emergency-btn:hover {
+  transform: scale(1.03);
+}
+
+.siren {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* STATUS */
+.status-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  margin-top: 20px;
+}
+
+.status-icon {
+  font-size: 25px;
+}
+
+/* NAV */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  border-top: 1px solid #ddd;
+}
+
+.nav-item {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+}
+
+.nav-item.active {
+  color: red;
+}
+
+/* RESPONDERS */
+.section-title {
+  margin-bottom: 20px;
+}
+
+.responder {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.responder:hover {
+  transform: scale(1.02);
+}
+
+.responder img {
+  width: 50px;
+  border-radius: 50%;
+}
+
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 20px 0;
+  border-radius: 10px;
+}
+
+/* BUTTON */
+.primary-btn {
+  width: 100%;
+  padding: 15px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 12px;
+}
+
+/* TRACKING */
+.map {
+  background: url('https://maps.gstatic.com/tactile/basepage/pegman_sherlock.png');
+  background-size: cover;
+}
+
+.tracking-box {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.tracking-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.responder-info {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.responder-info img {
+  width: 50px;
+  border-radius: 50%;
+}
+
+.traffic {
+  color: green;
+}
+
+.eta {
+  font-size: 40px;
+  color: red;
+}
+
+/* CALL BUTTONS */
+.call-btn {
+  width: 100%;
+  padding: 15px;
+  background: red;
+  color: white;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+.end-btn {
+  width: 100%;
+  padding: 15px;
+  background: #ccc;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+/* AUTH PAGE */
+.auth-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff2e2e, #a80000);
+}
+
+.auth-container {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.auth-tabs {
+  display: flex;
+  margin: 20px 0;
+}
+
+.auth-tabs button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+}
+
+.auth-tabs .active {
+  background: red;
+  color: white;
+}
+
+.form {
+  display: none;
+}
+
+.form.active {
+  display: block;
+}
+
+.form input,
+.form select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+/* 🔥 GLOBAL SMOOTHNESS */
+* {
+  transition: all 0.25s ease;
+}
+
+body {
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* 🔴 PULSING EMERGENCY BUTTON */
+.emergency-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.emergency-btn::after {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: rgba(255,255,255,0.1);
+  top: -50%;
+  left: -50%;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {transform: scale(0.8); opacity: 0.6;}
+  70% {transform: scale(1.2); opacity: 0;}
+  100% {opacity: 0;}
+}
+
+/* ✨ GLASS EFFECT */
+.tracking-box {
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.85);
+}
+
+/* 🟢 CLICK EFFECT */
+button:active, .responder:active {
+  transform: scale(0.97);
+}
+
+/* 📱 NAV INTERACTION */
+.nav-item {
+  cursor: pointer;
+}
+
+.nav-item:hover {
+  transform: translateY(-3px);
+}
+
+/* 🟡 SELECTED RESPONDER */
+.responder.selected {
+  border: 2px solid red;
+  background: #fff5f5;
+}
+
+/* 🔵 FAKE MAP */
+.map {
+  background: linear-gradient(
+    rgba(0,0,0,0.2),
+    rgba(0,0,0,0.2)
+  ),
+  url("https://maps.googleapis.com/maps/api/staticmap?center=kampala&zoom=14&size=600x800&maptype=roadmap");
+  background-size: cover;
+}
+
+/* ETA ANIMATION */
+.eta span {
+  animation: pop 0.4s ease;
+}
+
+@keyframes pop {
+  0% {transform: scale(0.7);}
+  100% {transform: scale(1);}
+}
+
+/* SUCCESS SCREEN */
+.success-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #00c853, #009624);
+  color: white;
+}
+
+.success-container {
+  text-align: center;
+  padding: 30px;
+}
+
+.checkmark {
+  font-size: 60px;
+  animation: pop 0.5s ease;
+}
+
+.responder-summary {
+  margin: 20px 0;
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  border-radius: 15px;
+}
+
+/* RATING */
+.stars span {
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.stars span.active {
+  color: gold;
+}

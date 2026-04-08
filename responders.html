@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Responders</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h2 class="section-title">Available Responders</h2>
+
+ <div class="responder" onclick="selectResponder('Sarah N.', '1.2 km', this)">
+    <img src="https://i.pravatar.cc/101">
+    <div>
+      <h3>Sarah N.</h3>
+      <p>Midwife • 1.2 km away</p>
+    </div>
+  </div>
+
+  <div class="responder" onclick="selectResponder('John K.', '2.5 km')">
+    <img src="https://i.pravatar.cc/102">
+    <div>
+      <h3>John K.</h3>
+      <p>Driver • 2.5 km away</p>
+    </div>
+  </div>
+
+  <textarea placeholder="Describe your condition (optional)"></textarea>
+
+  <button class="primary-btn" onclick="goToTracking()">Confirm Request</button>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

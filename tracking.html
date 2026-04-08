@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tracking</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="map">
+
+<div class="tracking-box">
+
+  <div class="tracking-header">
+    <span onclick="endSession()">✕</span>
+    <p>🚑 On the way to you</p>
+  </div>
+
+  <div class="responder-info">
+    <img src="https://i.pravatar.cc/103">
+    <div>
+      <h3 id="responderName"></h3>
+      <p id="distance"></p>
+    </div>
+  </div>
+
+  <p class="traffic">● Traffic is clear</p>
+
+  <div class="eta">
+    <span id="timer">3</span>
+    <p>minutes</p>
+  </div>
+
+  <button class="call-btn">📞 Call Responder</button>
+  <button class="end-btn" onclick="endSession()">End Session</button>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

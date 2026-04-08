@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EMARA - Login</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-body">
+
+<div class="auth-container">
+
+  <h1 class="logo">EMARA</h1>
+  <p class="subtitle">Emergency help in one tap</p>
+
+  <!-- TOGGLE -->
+  <div class="auth-tabs">
+    <button class="active" onclick="showLogin()">Login</button>
+    <button onclick="showSignup()">Sign Up</button>
+  </div>
+
+  <!-- LOGIN FORM -->
+  <div id="loginForm" class="form active">
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+
+    <select>
+      <option>Help Seeker</option>
+      <option>Responder</option>
+    </select>
+
+    <button class="primary-btn" onclick="goToDashboard()">Login</button>
+  </div>
+
+  <!-- SIGNUP FORM -->
+  <div id="signupForm" class="form">
+    <input type="text" placeholder="Full Name">
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+
+    <select>
+      <option>Help Seeker</option>
+      <option>Responder</option>
+    </select>
+
+    <button class="primary-btn" onclick="goToDashboard()">Create Account</button>
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
